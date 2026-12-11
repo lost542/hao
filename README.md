@@ -21,12 +21,12 @@
 ## 当前进度（诚实标注）
 
 - [x] 评分卡 v0.1、固定题库 6 道、汇总脚本可运行
-- [ ] 第一轮同题横评（比价购物题，豆包 / DeepSeek / Kimi）：待跑
-- [ ] 真实结果回填与结论：待横评完成
+- [x] 第一轮同题横评第 1 次（2026-12-11，比价购物题，豆包 / DeepSeek / Kimi 网页版）：Kimi 68.0 / DeepSeek 66.5 / 豆包 64.0，三家均未找到可核实现货，均未编造
+- [ ] 每家第 2 次（稳定性）与更多题目
 
 ## 运行
 
 ```bash
 python3 evaluate.py            # 用示例数据演示完整流程
-python3 evaluate.py --results data/my_results.json   # 换成真实结果
+python3 evaluate.py --results data/results.json      # 真实横评结果
 ```

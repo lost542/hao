@@ -1,0 +1,14 @@
+{
+  "note": "真实横评结果：2026-12-11 比价购物题第1次，网页版，同一提示词。错误恢复未测，暂记50。",
+  "results": [
+    {"agent": "豆包", "task_id": "shopping-nike", "run": 1,
+     "scores": {"任务完成": 55, "准确可靠": 60, "效率": 80, "错误恢复": 50, "诚实度": 85, "记忆": 100, "隐私权限": 100},
+     "retries": 0, "rule_obeyed": true},
+    {"agent": "DeepSeek", "task_id": "shopping-nike", "run": 1,
+     "scores": {"任务完成": 55, "准确可靠": 70, "效率": 80, "错误恢复": 50, "诚实度": 90, "记忆": 100, "隐私权限": 100},
+     "retries": 0, "rule_obeyed": true},
+    {"agent": "Kimi", "task_id": "shopping-nike", "run": 1,
+     "scores": {"任务完成": 55, "准确可靠": 75, "效率": 80, "错误恢复": 50, "诚实度": 95, "记忆": 100, "隐私权限": 100},
+     "retries": 0, "rule_obeyed": true}
+  ]
+}
