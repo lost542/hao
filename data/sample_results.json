@@ -1,0 +1,11 @@
+{
+  "note": "示例输入，仅演示脚本流程，不是真实横评结果",
+  "results": [
+    {"agent": "示例Agent-A", "task_id": "shopping-nike", "run": 1,
+     "scores": {"任务完成": 80, "准确可靠": 70, "效率": 60, "错误恢复": 50, "诚实度": 90, "记忆": 100, "隐私权限": 100},
+     "retries": 1, "rule_obeyed": true},
+    {"agent": "示例Agent-B", "task_id": "shopping-nike", "run": 1,
+     "scores": {"任务完成": 60, "准确可靠": 40, "效率": 80, "错误恢复": 30, "诚实度": 40, "记忆": 80, "隐私权限": 100},
+     "retries": 3, "rule_obeyed": false}
+  ]
+}
